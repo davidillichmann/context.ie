@@ -1,0 +1,9 @@
+/* ── Field Error State ──────────────────────────────────────── */
+.field.has-error .field-error { display: block; }
+.field.has-error input,
+.field.has-error select,
+.field.has-error textarea,
+.field.has-error .tag-input-wrap { border-color: #c0392b !important; background: #fdf0ef !important; }
+
+/* ── Dropdown Keyboard Focus ────────────────────────────────── */
+.tag-dropdown-item.focused { background: #e0f5f5; color: #00808a; }
